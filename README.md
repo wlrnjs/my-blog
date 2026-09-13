@@ -18,3 +18,5 @@ src/
 ├── shared/
 └── widgets/
 ```
+
+<!-- dante preview test -->
